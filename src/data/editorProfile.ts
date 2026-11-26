@@ -1,3 +1,7 @@
+import heroStudioImage from '../assets/images/hero_studio_colorful_1795701500000.jpg';
+import contactStudioImage from '../assets/images/contact_studio_horizon_1795626827264.jpg';
+import aboutStudioImage from '../assets/images/about_studio_colorful_1795701500000.jpg';
+
 /**
  * Configurações editáveis do editor.
  * Atualize aqui nome/marca, WhatsApp, biografia e imagens.
@@ -5,9 +9,9 @@
 export const EDITOR_PROFILE = {
   brandName: 'PRO-CLIP POST PRODUCTION',
   roleLabel: 'Editor Audiovisual · Cultura Pop & Entretenimento',
-  heroImageUrl: '/src/assets/images/hero_studio_colorful_1795701500000.jpg',
-  contactImageUrl: '/src/assets/images/contact_studio_horizon_1795626827264.jpg',
-  aboutImageUrl: '/src/assets/images/about_studio_colorful_1795701500000.jpg',
+  heroImageUrl: heroStudioImage,
+  contactImageUrl: contactStudioImage,
+  aboutImageUrl: aboutStudioImage,
 
   // WhatsApp direto do Tiago Lima: (12) 98805-3386
   whatsappNumber: '5512988053386',
