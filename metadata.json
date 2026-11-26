@@ -1,0 +1,6 @@
+{
+  "name": "CorteGeek — Portfólio de Edição Audiovisual",
+  "description": "Portfólio de edição de vídeos verticais, storytelling visual e conteúdo geek, cultura pop, cinema e entretenimento.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
